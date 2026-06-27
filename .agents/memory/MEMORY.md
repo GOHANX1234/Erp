@@ -1,0 +1,1 @@
+- [EduCore module structure](educore-modules.md) — sidebar links to new named files, old files (hr/finance/inventory/crm/projects.php) removed
